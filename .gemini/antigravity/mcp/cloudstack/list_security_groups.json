@@ -1,0 +1,1 @@
+{"name":"list_security_groups","description":"List security groups","parameters":{"additionalProperties":false,"properties":{"securitygroupname":{"description":"Security group name to filter","type":"string"},"virtualmachineid":{"description":"VM ID to show associated security groups","type":"string"}},"type":"object"}}

@@ -1,0 +1,1 @@
+{"name":"list_capacity","description":"List system capacity information","parameters":{"additionalProperties":false,"properties":{"type":{"description":"Capacity type (0=Memory, 1=CPU, 2=Storage, etc.)","type":"number"},"zoneid":{"description":"Zone ID to filter capacity","type":"string"}},"type":"object"}}

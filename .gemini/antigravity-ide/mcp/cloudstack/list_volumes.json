@@ -1,0 +1,1 @@
+{"name":"list_volumes","description":"List storage volumes","parameters":{"additionalProperties":false,"properties":{"type":{"description":"Volume type (ROOT, DATADISK)","type":"string"},"virtualmachineid":{"description":"VM ID to filter volumes","type":"string"},"zoneid":{"description":"Zone ID to filter volumes","type":"string"}},"type":"object"}}

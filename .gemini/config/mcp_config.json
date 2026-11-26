@@ -1,0 +1,91 @@
+{
+  "mcpServers": {
+    "cloudstack": {
+      "command": "/home/ravitheja/.nvm/versions/node/v22.23.1/bin/node",
+      "args": [
+        "/home/ravitheja/antigravity/cloudstack-mcp-server/build/index.js"
+      ],
+      "env": {
+        "CLOUDSTACK_API_URL": "http://192.168.0.114:8080/client/api",
+        "CLOUDSTACK_API_KEY": "8-l_99PdMRJDEt4xadSOdHV9ISrGzNzxybrcJRYCQ4E1lIzx9ef4LpezPFhotBZLYiVt9ZdrBelV7-FEsIq8lw",
+        "CLOUDSTACK_SECRET_KEY": "hWL32D1CNtai99TvcIxT384HGrwhs_nFyKcsU8xHmFG6LewEN2vdm1cOzuNHDyT6n6uwdzLEF8hTyNpQsPF9tg",
+        "CLOUDSTACK_TIMEOUT": "30000",
+        "NO_PROXY": "192.168.0.0/16,10.10.10.0/24,localhost,127.0.0.1",
+        "no_proxy": "192.168.0.0/16,10.10.10.0/24,localhost,127.0.0.1"
+      }
+    },
+    "kubernetes": {
+      "command": "/home/ravitheja/.nvm/versions/node/v22.23.1/bin/node",
+      "args": [
+        "/home/ravitheja/antigravity/k8s-mcp-wrapper.js"
+      ],
+      "env": {
+        "KUBECONFIG": "/home/ravitheja/.kube/config"
+      }
+    },
+    "aws-zabbix": {
+      "command": "/home/ravitheja/.nvm/versions/node/v22.23.1/bin/node",
+      "args": [
+        "/home/ravitheja/antigravity/zabbix-mcp-server/index.js"
+      ],
+      "env": {
+        "ZABBIX_NAME": "aws_zabbix",
+        "ZABBIX_URL": "http://127.0.0.1:8800/api_jsonrpc.php",
+        "ZABBIX_API_TOKEN": "b5e355e38a0125385c3e1968b28da1dfd26d73d4160235a855a3e95f6d6a5424",
+        "NO_PROXY": "192.168.0.0/16,192.162.0.0/16,10.10.10.0/24,localhost,127.0.0.1",
+        "no_proxy": "192.168.0.0/16,192.162.0.0/16,10.10.10.0/24,localhost,127.0.0.1"
+      }
+    },
+    "zabbix-server-2": {
+      "command": "/home/ravitheja/.nvm/versions/node/v22.23.1/bin/node",
+      "args": [
+        "/home/ravitheja/antigravity/zabbix-mcp-server/index.js"
+      ],
+      "env": {
+        "ZABBIX_NAME": "blr_zabbix",
+        "ZABBIX_URL": "http://192.168.0.234:8080/api_jsonrpc.php",
+        "ZABBIX_API_TOKEN": "81a3eb9d6f73e839c3113c5a28ab859acd9007e450f1ce2bf84eb339d20d64ca",
+        "NO_PROXY": "192.168.0.0/16,192.162.0.0/16,10.10.10.0/24,localhost,127.0.0.1",
+        "no_proxy": "192.168.0.0/16,192.162.0.0/16,10.10.10.0/24,localhost,127.0.0.1"
+      }
+    },
+    "truenas": {
+      "command": "/home/ravitheja/.nvm/versions/node/v22.23.1/bin/node",
+      "args": [
+        "/home/ravitheja/antigravity/truenas-mcp-server/index.js"
+      ],
+      "env": {
+        "TRUENAS_URL": "http://192.168.0.108",
+        "TRUENAS_API_KEY": "2-A86dI8OHICrr5Q5AFomNm1DBFkrCWoTPnH6XEXWLKW2t2vCUUyiucB0YTYWBNaO5",
+        "NO_PROXY": "192.168.0.0/16,localhost,127.0.0.1",
+        "no_proxy": "192.168.0.0/16,localhost,127.0.0.1"
+      }
+    },
+    "dev-zabbix": {
+      "command": "/home/ravitheja/.nvm/versions/node/v22.23.1/bin/node",
+      "args": [
+        "/home/ravitheja/antigravity/zabbix-mcp-server/index.js"
+      ],
+      "env": {
+        "ZABBIX_NAME": "dev_zabbix",
+        "ZABBIX_URL": "http://192.168.0.148:8080/api_jsonrpc.php",
+        "ZABBIX_API_TOKEN": "877a8cc7a7b9b48119a177456c305b916bacc876f46952b2f3cfa46aa12cc025",
+        "NO_PROXY": "192.168.0.0/16,192.162.0.0/16,10.10.10.0/24,localhost,127.0.0.1",
+        "no_proxy": "192.168.0.0/16,192.162.0.0/16,10.10.10.0/24,localhost,127.0.0.1"
+      }
+    },
+    "netmaker": {
+      "command": "/home/ravitheja/.nvm/versions/node/v22.23.1/bin/node",
+      "args": [
+        "/home/ravitheja/antigravity/netmaker-mcp-server/index.js"
+      ],
+      "env": {
+        "NETMAKER_URL": "http://192.168.0.148:8081",
+        "NETMAKER_HOST": "vpn-dev.alpha.simadvisory.com",
+        "NETMAKER_MASTER_KEY": "y6j+tricShyOjpgg4CscgXBoG4PRV3bG1sWOaUccVNvw2TU19TJ1mc/3xm8c1u4Y",
+        "NO_PROXY": "192.168.0.0/16,localhost,127.0.0.1",
+        "no_proxy": "192.168.0.0/16,localhost,127.0.0.1"
+      }
+    }
+  }
+}

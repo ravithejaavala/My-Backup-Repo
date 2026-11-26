@@ -1,0 +1,1 @@
+{"name":"list_async_jobs","description":"List asynchronous jobs","parameters":{"additionalProperties":false,"properties":{"jobstatus":{"description":"Job status (0=pending, 1=success, 2=error)","type":"number"},"keyword":{"description":"Keyword to search jobs","type":"string"}},"type":"object"}}

@@ -1,0 +1,1 @@
+{"name":"truenas_get_datasets","description":"Get list of ZFS datasets, mountpoints, available and used space, compression, and snapshot count.","parameters":{"properties":{"pool":{"description":"Optional pool name filter (e.g. \"boot-pool\" or storage pool name)","type":"string"}},"type":"object"}}

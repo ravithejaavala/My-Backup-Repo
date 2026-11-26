@@ -1,0 +1,1 @@
+{"name":"truenas_get_apps","description":"List installed TrueNAS SCALE applications, containers, and deployment status.","parameters":{"properties":{},"type":"object"}}

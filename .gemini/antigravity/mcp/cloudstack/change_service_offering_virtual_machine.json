@@ -1,0 +1,1 @@
+{"name":"change_service_offering_virtual_machine","description":"Change service offering for virtual machine","parameters":{"additionalProperties":false,"properties":{"id":{"description":"VM ID","type":"string"},"serviceofferingid":{"description":"New service offering ID","type":"string"}},"required":["id","serviceofferingid"],"type":"object"}}

@@ -1,0 +1,1 @@
+{"name":"truenas_get_shares","description":"List file sharing configurations (SMB, NFS) including share name, path, and enabled status.","parameters":{"properties":{"type":{"description":"Type of shares to retrieve (default: all)","enum":["all","smb","nfs"],"type":"string"}},"type":"object"}}

@@ -1,0 +1,1 @@
+{"name":"list_virtual_machine_metrics","description":"List virtual machine performance metrics","parameters":{"additionalProperties":false,"properties":{"id":{"description":"Specific VM ID","type":"string"},"zoneid":{"description":"Zone ID to filter VMs","type":"string"}},"type":"object"}}

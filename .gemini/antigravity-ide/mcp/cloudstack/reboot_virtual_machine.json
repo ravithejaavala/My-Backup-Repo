@@ -1,0 +1,1 @@
+{"name":"reboot_virtual_machine","description":"Reboot a virtual machine","parameters":{"additionalProperties":false,"properties":{"id":{"description":"VM ID to reboot","type":"string"}},"required":["id"],"type":"object"}}

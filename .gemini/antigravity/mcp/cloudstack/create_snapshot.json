@@ -1,0 +1,1 @@
+{"name":"create_snapshot","description":"Create a snapshot of a volume","parameters":{"additionalProperties":false,"properties":{"name":{"description":"Snapshot name","type":"string"},"volumeid":{"description":"Volume ID to snapshot","type":"string"}},"required":["volumeid"],"type":"object"}}

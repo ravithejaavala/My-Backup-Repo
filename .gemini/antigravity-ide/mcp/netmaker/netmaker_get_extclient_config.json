@@ -1,0 +1,1 @@
+{"name":"netmaker_get_extclient_config","description":"Retrieve the WireGuard configuration (.conf) file content or QR code data for an external client.","parameters":{"properties":{"clientid":{"description":"Client identifier","type":"string"},"network":{"description":"Network ID","type":"string"}},"required":["network","clientid"],"type":"object"}}

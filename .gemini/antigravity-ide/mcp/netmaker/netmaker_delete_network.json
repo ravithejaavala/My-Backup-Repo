@@ -1,0 +1,1 @@
+{"name":"netmaker_delete_network","description":"Delete a Netmaker virtual network.","parameters":{"properties":{"netid":{"description":"Network ID to delete","type":"string"}},"required":["netid"],"type":"object"}}

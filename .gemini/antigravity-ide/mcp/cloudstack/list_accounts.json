@@ -1,0 +1,1 @@
+{"name":"list_accounts","description":"List accounts","parameters":{"additionalProperties":false,"properties":{"accounttype":{"description":"Account type (0=User, 1=Admin, 2=DomainAdmin)","type":"number"},"domainid":{"description":"Domain ID to filter accounts","type":"string"},"state":{"description":"Account state","type":"string"}},"type":"object"}}

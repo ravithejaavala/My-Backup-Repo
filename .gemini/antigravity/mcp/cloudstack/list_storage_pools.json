@@ -1,0 +1,1 @@
+{"name":"list_storage_pools","description":"List storage pools","parameters":{"additionalProperties":false,"properties":{"clusterid":{"description":"Cluster ID to filter storage pools","type":"string"},"zoneid":{"description":"Zone ID to filter storage pools","type":"string"}},"type":"object"}}

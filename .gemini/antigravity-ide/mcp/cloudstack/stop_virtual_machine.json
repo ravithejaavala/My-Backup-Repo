@@ -1,0 +1,1 @@
+{"name":"stop_virtual_machine","description":"Stop a virtual machine","parameters":{"additionalProperties":false,"properties":{"forced":{"default":false,"description":"Force stop the VM","type":"boolean"},"id":{"description":"VM ID to stop","type":"string"}},"required":["id"],"type":"object"}}

@@ -1,0 +1,1 @@
+{"name":"list_service_offerings","description":"List service offerings (compute plans)","parameters":{"additionalProperties":false,"properties":{"domainid":{"description":"Domain ID to filter offerings","type":"string"},"issystem":{"default":false,"description":"Show system offerings","type":"boolean"}},"type":"object"}}

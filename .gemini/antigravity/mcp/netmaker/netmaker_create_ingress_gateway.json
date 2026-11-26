@@ -1,0 +1,1 @@
+{"name":"netmaker_create_ingress_gateway","description":"Promote an enrolled node to be an Ingress Gateway for external clients.","parameters":{"properties":{"network":{"description":"Network ID","type":"string"},"nodeid":{"description":"Node ID to promote","type":"string"}},"required":["network","nodeid"],"type":"object"}}

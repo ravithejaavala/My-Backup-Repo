@@ -1,0 +1,1 @@
+{"name":"netmaker_delete_egress_gateway","description":"Remove Egress Gateway configuration from a node.","parameters":{"properties":{"network":{"description":"Network ID","type":"string"},"nodeid":{"description":"Node ID","type":"string"}},"required":["network","nodeid"],"type":"object"}}

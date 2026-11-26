@@ -1,0 +1,1 @@
+{"name":"netmaker_get_network","description":"Get details of a specific Netmaker network by netid.","parameters":{"properties":{"netid":{"description":"Network ID name (e.g. \"sim-vpn\", \"cloudstack-vpn\")","type":"string"}},"required":["netid"],"type":"object"}}

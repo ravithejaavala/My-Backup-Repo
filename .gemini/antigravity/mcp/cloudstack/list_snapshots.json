@@ -1,0 +1,1 @@
+{"name":"list_snapshots","description":"List volume snapshots","parameters":{"additionalProperties":false,"properties":{"intervaltype":{"description":"Interval type (MANUAL, HOURLY, DAILY, WEEKLY, MONTHLY)","type":"string"},"volumeid":{"description":"Volume ID to filter snapshots","type":"string"}},"type":"object"}}

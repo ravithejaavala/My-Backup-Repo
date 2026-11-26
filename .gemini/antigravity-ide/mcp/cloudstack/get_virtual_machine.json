@@ -1,0 +1,1 @@
+{"name":"get_virtual_machine","description":"Get details of a specific virtual machine","parameters":{"additionalProperties":false,"properties":{"id":{"description":"VM ID","type":"string"}},"required":["id"],"type":"object"}}

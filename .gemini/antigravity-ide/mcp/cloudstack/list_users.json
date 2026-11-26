@@ -1,0 +1,1 @@
+{"name":"list_users","description":"List users","parameters":{"additionalProperties":false,"properties":{"account":{"description":"Account name to filter users","type":"string"},"domainid":{"description":"Domain ID to filter users","type":"string"},"state":{"description":"User state","type":"string"}},"type":"object"}}

@@ -1,0 +1,1 @@
+{"name":"resize_volume","description":"Resize a volume","parameters":{"additionalProperties":false,"properties":{"id":{"description":"Volume ID","type":"string"},"shrinkok":{"default":false,"description":"Allow shrinking","type":"boolean"},"size":{"description":"New size in GB","type":"number"}},"required":["id","size"],"type":"object"}}

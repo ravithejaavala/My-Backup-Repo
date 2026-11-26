@@ -1,0 +1,1 @@
+{"name":"attach_volume","description":"Attach volume to virtual machine","parameters":{"additionalProperties":false,"properties":{"deviceid":{"description":"Device ID","type":"number"},"id":{"description":"Volume ID","type":"string"},"virtualmachineid":{"description":"VM ID to attach to","type":"string"}},"required":["id","virtualmachineid"],"type":"object"}}

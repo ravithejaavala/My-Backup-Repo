@@ -1,0 +1,16 @@
+{
+  "id": "96a0529f-cabf-4b4a-a66a-4726ac54bc22",
+  "name": "ravi",
+  "projectResources": {
+    "resources": [
+      {
+        "folderUri": "file:///home/ravitheja/ravi"
+      }
+    ]
+  },
+  "permissionGrants": {
+    "v2Migrated": true
+  },
+  "settings": {},
+  "isWorkspaceOnly": false
+}

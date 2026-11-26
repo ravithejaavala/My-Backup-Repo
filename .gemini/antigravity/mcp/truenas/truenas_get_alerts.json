@@ -1,0 +1,1 @@
+{"name":"truenas_get_alerts","description":"Get list of active alerts, warnings, and system health status from TrueNAS.","parameters":{"properties":{},"type":"object"}}

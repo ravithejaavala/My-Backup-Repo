@@ -1,0 +1,1 @@
+{"name":"start_virtual_machine","description":"Start a virtual machine","parameters":{"additionalProperties":false,"properties":{"id":{"description":"VM ID to start","type":"string"}},"required":["id"],"type":"object"}}

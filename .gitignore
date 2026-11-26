@@ -1,0 +1,26 @@
+# Security: Ignore all credentials, keys, and tokens
+.ssh/
+*token*
+*.key
+*.pem
+*credentials*
+jetski-standalone-oauth-token
+config.json
+
+# Large executable binaries
+**/.gemini/**/bin/
+.gemini/bin/
+
+# Conversation databases and heavy transcripts (>100MB)
+**/.gemini/**/conversations/
+**/.gemini/**/brain/
+**/.gemini/**/scratch/
+**/.gemini/**/cache/
+**/.gemini/**/crashes/
+**/.gemini/**/daemon/
+**/.gemini/logs/
+*.db
+*.db-wal
+*.db-shm
+*.log
+*.jar

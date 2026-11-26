@@ -1,0 +1,1 @@
+{"name":"truenas_get_system_info","description":"Get TrueNAS system information including version, uptime, CPU cores/model, physical memory, and hardware model.","parameters":{"properties":{},"type":"object"}}

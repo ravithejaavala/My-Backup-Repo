@@ -1,0 +1,1 @@
+{"name":"scale_virtual_machine","description":"Scale virtual machine (change service offering)","parameters":{"additionalProperties":false,"properties":{"id":{"description":"VM ID to scale","type":"string"},"serviceofferingid":{"description":"New service offering ID","type":"string"}},"required":["id","serviceofferingid"],"type":"object"}}

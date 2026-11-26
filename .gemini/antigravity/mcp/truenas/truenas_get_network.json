@@ -1,0 +1,1 @@
+{"name":"truenas_get_network","description":"Get network interface configurations, IP addresses, aliases, and link status.","parameters":{"properties":{},"type":"object"}}

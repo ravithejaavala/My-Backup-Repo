@@ -1,0 +1,1 @@
+{"name":"list_ssh_key_pairs","description":"List SSH key pairs","parameters":{"additionalProperties":false,"properties":{"fingerprint":{"description":"Key fingerprint to filter","type":"string"},"name":{"description":"Key pair name to filter","type":"string"}},"type":"object"}}

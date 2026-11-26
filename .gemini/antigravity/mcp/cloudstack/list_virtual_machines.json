@@ -1,0 +1,1 @@
+{"name":"list_virtual_machines","description":"List virtual machines in CloudStack","parameters":{"additionalProperties":false,"properties":{"keyword":{"description":"Keyword to search VMs","type":"string"},"state":{"description":"VM state (Running, Stopped, etc.)","type":"string"},"zoneid":{"description":"Zone ID to filter VMs","type":"string"}},"type":"object"}}

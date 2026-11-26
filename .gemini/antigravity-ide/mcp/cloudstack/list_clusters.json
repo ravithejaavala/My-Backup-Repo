@@ -1,0 +1,1 @@
+{"name":"list_clusters","description":"List clusters","parameters":{"additionalProperties":false,"properties":{"hypervisor":{"description":"Hypervisor type","type":"string"},"zoneid":{"description":"Zone ID to filter clusters","type":"string"}},"type":"object"}}

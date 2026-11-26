@@ -1,0 +1,1 @@
+{"name":"truenas_get_services","description":"List TrueNAS system services (e.g. smb, nfs, ssh, smart, s3) and their running and autostart state.","parameters":{"properties":{},"type":"object"}}

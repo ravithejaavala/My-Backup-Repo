@@ -1,0 +1,1 @@
+{"name":"netmaker_list_nodes","description":"List enrolled nodes/gateways in a network (or across all networks).","parameters":{"properties":{"network":{"description":"Optional network ID (e.g. \"sim-vpn\"). If omitted, lists nodes for all networks.","type":"string"}},"type":"object"}}

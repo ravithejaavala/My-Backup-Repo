@@ -1,0 +1,1 @@
+{"name":"truenas_get_vms","description":"List virtual machines, status (RUNNING/STOPPED), vCPUs, and memory allocations.","parameters":{"properties":{},"type":"object"}}

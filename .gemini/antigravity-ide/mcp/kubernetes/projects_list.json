@@ -1,0 +1,1 @@
+{"name":"projects_list","description":"List all the OpenShift projects in the current cluster","parameters":{"properties":{"context":{"description":"Optional parameter selecting which context to run the tool in. Defaults to kubernetes-admin@kubernetes if not set","type":"string"}},"type":"object"}}

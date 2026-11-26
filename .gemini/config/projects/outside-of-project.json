@@ -1,0 +1,13 @@
+{
+  "id": "outside-of-project",
+  "name": "Outside of Project",
+  "permissionGrants": {
+    "permissionGrants": {
+      "allow": [
+        "read_file(/home/ravitheja/antigravity/zabbix-mcp-server/index.js)",
+        "command(/home/ravitheja/.nvm/versions/node/v22.23.1/bin/node -e \"\nimport { CloudStackClient } from '/home/ravitheja/antigravity/cloudstack-mcp-server/build/cloudstack-client.js';\n\nconst client = new CloudStackClient({\n  apiUrl: 'http://192.168.0.114:8080/client/api',\n  apiKey: '8-l_99PdMRJDEt4xadSOdHV9ISrGzNzxybrcJRYCQ4E1lIzx9ef4LpezPFhotBZLYiVt9ZdrBelV7-FEsIq8lw',\n  secretKey: 'hWL32D1CNtai99TvcIxT384HGrwhs_nFyKcsU8xHmFG6LewEN2vdm1cOzuNHDyT6n6uwdzLEF8hTyNpQsPF9tg'\n});\n\nclient.request('listPortForwardingRules', {}).then(res => {\n  console.log(JSON.stringify(res.listportforwardingrulesresponse?.portforwardingrule, null, 2));\n}).catch(console.error);\n\")"
+      ]
+    },
+    "v2Migrated": true
+  }
+}

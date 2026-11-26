@@ -1,0 +1,1 @@
+{"name":"list_domains","description":"List domains","parameters":{"additionalProperties":false,"properties":{"level":{"description":"Domain level","type":"number"},"name":{"description":"Domain name","type":"string"}},"type":"object"}}

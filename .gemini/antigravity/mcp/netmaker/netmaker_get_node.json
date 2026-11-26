@@ -1,0 +1,1 @@
+{"name":"netmaker_get_node","description":"Get details of a specific node in a network.","parameters":{"properties":{"network":{"description":"Network ID of the node","type":"string"},"nodeid":{"description":"Node ID","type":"string"}},"required":["network","nodeid"],"type":"object"}}

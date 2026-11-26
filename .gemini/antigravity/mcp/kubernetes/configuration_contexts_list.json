@@ -1,0 +1,1 @@
+{"name":"configuration_contexts_list","description":"List all available context names and associated server urls from the kubeconfig file","parameters":{"properties":{},"type":"object"}}

@@ -1,0 +1,1 @@
+{"name":"list_usage_records","description":"List usage records for billing","parameters":{"additionalProperties":false,"properties":{"enddate":{"description":"End date (YYYY-MM-DD)","type":"string"},"startdate":{"description":"Start date (YYYY-MM-DD)","type":"string"},"type":{"description":"Usage type","type":"number"}},"required":["startdate","enddate"],"type":"object"}}

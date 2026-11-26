@@ -1,0 +1,1 @@
+{"name":"netmaker_list_networks","description":"List all WireGuard virtual networks configured in Netmaker.","parameters":{"properties":{},"type":"object"}}

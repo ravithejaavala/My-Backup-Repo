@@ -1,0 +1,1 @@
+{"name":"netmaker_list_keys","description":"List node enrollment access keys for a network.","parameters":{"properties":{"network":{"description":"Network ID","type":"string"}},"required":["network"],"type":"object"}}

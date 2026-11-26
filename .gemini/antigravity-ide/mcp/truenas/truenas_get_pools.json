@@ -1,0 +1,1 @@
+{"name":"truenas_get_pools","description":"Get ZFS storage pools, status (ONLINE/DEGRADED), topology, healthy state, and allocated/free storage.","parameters":{"properties":{},"type":"object"}}

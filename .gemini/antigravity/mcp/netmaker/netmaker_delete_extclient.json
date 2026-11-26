@@ -1,0 +1,1 @@
+{"name":"netmaker_delete_extclient","description":"Delete/revoke an external WireGuard client.","parameters":{"properties":{"clientid":{"description":"Client identifier","type":"string"},"network":{"description":"Network ID","type":"string"}},"required":["network","clientid"],"type":"object"}}

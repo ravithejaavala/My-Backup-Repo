@@ -1,0 +1,1 @@
+{"name":"truenas_get_disks","description":"Get physical disk drives list, disk models, serials, disk size, type (SSD/HDD), and SMART status.","parameters":{"properties":{},"type":"object"}}

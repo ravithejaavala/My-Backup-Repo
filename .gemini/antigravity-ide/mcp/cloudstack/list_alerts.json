@@ -1,0 +1,1 @@
+{"name":"list_alerts","description":"List system alerts","parameters":{"additionalProperties":false,"properties":{"type":{"description":"Alert type","type":"string"}},"type":"object"}}

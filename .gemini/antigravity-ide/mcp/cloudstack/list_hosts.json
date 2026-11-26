@@ -1,0 +1,1 @@
+{"name":"list_hosts","description":"List hosts","parameters":{"additionalProperties":false,"properties":{"hypervisor":{"description":"Hypervisor type","type":"string"},"state":{"description":"Host state","type":"string"},"type":{"description":"Host type (Routing, Storage, etc.)","type":"string"},"zoneid":{"description":"Zone ID to filter hosts","type":"string"}},"type":"object"}}

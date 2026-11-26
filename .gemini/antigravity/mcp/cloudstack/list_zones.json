@@ -1,0 +1,1 @@
+{"name":"list_zones","description":"List availability zones","parameters":{"additionalProperties":false,"properties":{"available":{"default":true,"description":"Show only available zones","type":"boolean"}},"type":"object"}}

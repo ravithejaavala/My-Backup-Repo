@@ -1,0 +1,1 @@
+{"name":"netmaker_delete_ingress_gateway","description":"Demote an Ingress Gateway back to a regular node.","parameters":{"properties":{"network":{"description":"Network ID","type":"string"},"nodeid":{"description":"Node ID","type":"string"}},"required":["network","nodeid"],"type":"object"}}

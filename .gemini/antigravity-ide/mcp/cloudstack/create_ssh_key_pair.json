@@ -1,0 +1,1 @@
+{"name":"create_ssh_key_pair","description":"Create a new SSH key pair","parameters":{"additionalProperties":false,"properties":{"name":{"description":"Key pair name","type":"string"},"publickey":{"description":"Public key string (optional - generates if not provided)","type":"string"}},"required":["name"],"type":"object"}}

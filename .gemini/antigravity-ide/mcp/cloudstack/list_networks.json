@@ -1,0 +1,1 @@
+{"name":"list_networks","description":"List networks","parameters":{"additionalProperties":false,"properties":{"isdefault":{"description":"Filter by default networks","type":"boolean"},"type":{"description":"Network type (Isolated, Shared, L2)","type":"string"},"zoneid":{"description":"Zone ID to filter networks","type":"string"}},"type":"object"}}

@@ -1,0 +1,1 @@
+{"name":"netmaker_list_extclients","description":"List external WireGuard clients configured for a network.","parameters":{"properties":{"network":{"description":"Network ID","type":"string"}},"required":["network"],"type":"object"}}

@@ -1,0 +1,1 @@
+{"name":"detach_volume","description":"Detach volume from virtual machine","parameters":{"additionalProperties":false,"properties":{"id":{"description":"Volume ID","type":"string"}},"required":["id"],"type":"object"}}

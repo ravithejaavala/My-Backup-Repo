@@ -1,0 +1,1 @@
+{"name":"associate_ip_address","description":"Acquire a new public IP address","parameters":{"additionalProperties":false,"properties":{"networkid":{"description":"Network ID","type":"string"},"vpcid":{"description":"VPC ID","type":"string"},"zoneid":{"description":"Zone ID","type":"string"}},"type":"object"}}

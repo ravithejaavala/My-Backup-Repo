@@ -1,0 +1,1 @@
+{"name":"list_load_balancer_rules","description":"List load balancer rules","parameters":{"additionalProperties":false,"properties":{"publicipid":{"description":"Public IP ID to filter rules","type":"string"},"zoneid":{"description":"Zone ID to filter rules","type":"string"}},"type":"object"}}

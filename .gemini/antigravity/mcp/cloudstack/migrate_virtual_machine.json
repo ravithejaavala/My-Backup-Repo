@@ -1,0 +1,1 @@
+{"name":"migrate_virtual_machine","description":"Migrate virtual machine to another host","parameters":{"additionalProperties":false,"properties":{"hostid":{"description":"Target host ID","type":"string"},"virtualmachineid":{"description":"VM ID to migrate","type":"string"}},"required":["virtualmachineid"],"type":"object"}}
